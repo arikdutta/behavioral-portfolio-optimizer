@@ -5,6 +5,7 @@ from scipy.optimize import minimize
 import matplotlib.pyplot as plt
 import warnings
 
+
 warnings.filterwarnings("ignore")
 
 class BehavioralOptimizer:
